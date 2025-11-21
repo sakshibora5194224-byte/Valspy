@@ -1,0 +1,8 @@
+gpiozero
+pygame
+opencv-python
+flask
+vosk
+numpy
+pyttsx3
+openai
